@@ -1,0 +1,4 @@
+*.csv
+*.parquet
+output/
+__pycache__/
